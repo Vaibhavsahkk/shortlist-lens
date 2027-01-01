@@ -1,4 +1,4 @@
-# Notes on design and testing
+# Design and testing notes
 
 These are the short notes I kept while building Shortlist Lens. The README explains how to use the app; this page records a few decisions and bugs that are easy to forget later.
 

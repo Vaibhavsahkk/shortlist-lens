@@ -149,4 +149,4 @@ The runtime packages are in [requirements.txt](requirements.txt): FastAPI, Uvico
 
 PyMuPDF is AGPL-3.0. It is only used in `app/ingest.py`, so it can be swapped out if the project is ever used in a setting where that licence is a problem.
 
-The short notes I kept on design decisions, bugs and testing are in [docs/engineering-notes.md](docs/engineering-notes.md).
+My rough work is kept in [docs/rough-work](docs/rough-work/): the [requirements analysis](docs/rough-work/requirements-analysis.md), [design and testing notes](docs/rough-work/design-notes.md) and [verification log](docs/rough-work/test-log.md).
