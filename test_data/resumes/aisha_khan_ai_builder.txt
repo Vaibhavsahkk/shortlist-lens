@@ -1,0 +1,20 @@
+AISHA KHAN
+aisha.khan@example.com | +91 90000 00001 | Bengaluru, India | github.com/example-aisha
+
+PROFESSIONAL SUMMARY
+Early-career software builder focused on practical AI workflows and clear developer documentation.
+Built a practical AI workflow in Python that saved a student club six hours of manual policy lookup each week.
+Created reusable evaluation checklists for LLM responses and presented findings to 60 peers.
+
+TECHNICAL SKILLS
+Python, REST APIs, JSON, SQL, Git, LLMs, Prompt Engineering, RAG, AI Agents, GitHub Actions
+
+SELECTED PROJECTS
+Built a RAG assistant in Python for an internal policy handbook, grounding LLM answers with citations and cutting research time by 35%.
+Implemented prompt engineering and structured JSON outputs for an LLM support assistant, cutting unsupported answers by 30%.
+Developed REST APIs in FastAPI backed by SQL, and documented Git workflows for a four-person project team.
+Prototyped an AI agent that calls a mock HR ticket API using tool calling, and presented failure cases at a college demo.
+
+EDUCATION
+B.Tech in Computer Science and Engineering, Kaveri Institute of Technology, Bengaluru | 2021 - 2025
+Coursework: data structures, databases, operating systems, and software engineering.

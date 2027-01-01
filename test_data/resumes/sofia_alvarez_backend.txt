@@ -1,0 +1,21 @@
+SOFIA ALVAREZ
+sofia.alvarez@example.com | +91 90000 00003 | Pune, India
+
+PROFESSIONAL SUMMARY
+Backend engineer who enjoys debugging production services and making integrations dependable.
+Maintains clear runbooks and collaborates closely with support teams during client releases.
+
+TECHNICAL SKILLS
+Java, Spring Boot, REST APIs, JSON, SQL, PostgreSQL, Docker, Git, Linux, JUnit
+
+WORK EXPERIENCE
+Software Engineer, Cedar and Byte Solutions (fictional), Pune | Jul 2023 - Present
+Developed Java services that expose REST APIs and exchange JSON payloads with partner systems.
+Designed normalized PostgreSQL schemas and tuned SQL queries for month-end reporting.
+Containerised backend services with Docker for repeatable staging and production releases.
+Maintained Git branching conventions and reviewed pull requests for a six-person team.
+Troubleshot Linux service failures with application logs and thread dumps.
+
+EDUCATION
+B.E. in Information Technology, Western Ghats Institute of Technology (fictional), Pune | 2019 - 2023
+Coursework: operating systems, computer networks, database management, and distributed systems.

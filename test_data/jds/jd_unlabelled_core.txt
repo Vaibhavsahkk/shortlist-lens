@@ -1,0 +1,1 @@
+We are looking for a backend builder to join our small tools team. You will work with Python, SQL and REST APIs to connect internal systems. Experience with Docker or Linux is welcome, and you will write clear Git-based handovers for client teams. The role sits with our delivery group and includes direct conversations with support leads.

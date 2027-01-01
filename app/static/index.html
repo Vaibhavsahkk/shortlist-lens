@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Shortlist Lens is an evidence-first resume to job description matcher: a transparent score, exact skill gaps, three tailored screening questions and a five-line recruiter summary. Runs locally with no key.">
+  <meta name="color-scheme" content="light">
+  <title>Shortlist Lens — See the evidence, not just the score</title>
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/styles.css">
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#analyzer">Skip to the analyser</a>
+
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="Shortlist Lens home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40" width="40" height="40" role="presentation">
+          <rect width="40" height="40" rx="11" fill="currentColor"/>
+          <circle cx="17.5" cy="17.5" r="7.5" fill="none" stroke="#fbf6ef" stroke-width="3"/>
+          <path d="M23.5 23.5 L31 31" stroke="#f4ad96" stroke-width="3.6" stroke-linecap="round"/>
+          <path d="M14 17.7 l2.4 2.4 l4.7 -5.2" fill="none" stroke="#fbf6ef" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </span>
+      <span class="brand-text">
+        <span class="brand-name">Shortlist Lens</span>
+        <span class="brand-tagline">Evidence-first screening</span>
+      </span>
+    </a>
+    <div class="trust-badge" aria-label="Runs locally with no account or API key required">
+      <span class="trust-dot" aria-hidden="true"></span>
+      100% local · no account or key needed
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="kicker">A second opinion, with receipts.</p>
+        <h1 id="hero-title">See the evidence,<br><em>not just the score.</em></h1>
+        <p class="hero-lede">Paste a job description, add a resume, and get an honest skill match you can explain to a hiring manager — with the exact evidence behind every point.</p>
+      </div>
+      <aside class="hero-note" aria-label="What Shortlist Lens is and is not">
+        <p class="hero-note-label">Built for busy recruiters</p>
+        <p>No black-box judgement. Shortlist Lens reads what the resume actually states, compares it with the skills in the JD, and turns the gaps into a better first conversation.</p>
+        <div class="hero-chips" aria-hidden="true">
+          <span>Transparent score</span>
+          <span>Exact gaps</span>
+          <span>3 tailored questions</span>
+        </div>
+      </aside>
+    </section>
+
+    <section id="analyzer" class="workspace" aria-labelledby="analyzer-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Start here</p>
+          <h2 id="analyzer-title">Compare a candidate with a role.</h2>
+        </div>
+        <p class="section-aside">Takes a few seconds. Your files stay on this machine.</p>
+      </div>
+
+      <form id="analyze-form" class="analyse-form" novalidate>
+        <div class="input-grid">
+          <article class="input-card">
+            <div class="card-heading">
+              <span class="step-index" aria-hidden="true">01</span>
+              <div>
+                <h3 id="resume-label">Candidate resume</h3>
+                <p class="card-subtitle">Upload one file</p>
+              </div>
+              <span class="format-tag">PDF or TXT</span>
+            </div>
+
+            <div id="dropzone" class="dropzone">
+              <input id="resume-input" class="file-input" type="file" name="resume" accept=".pdf,.txt,application/pdf,text/plain" aria-labelledby="resume-label" aria-describedby="resume-help resume-error">
+              <span class="upload-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="26" height="26" role="presentation">
+                  <path d="M12 16V4m0 0L7.5 8.5M12 4l4.5 4.5M5 15v3a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+              <p class="dropzone-title"><span id="dropzone-lead">Drop a resume here</span> <span class="dropzone-or">or <span class="browse-text">browse</span></span></p>
+              <p id="resume-help" class="dropzone-help">Text-layer PDF or plain .txt · up to 5 MB</p>
+            </div>
+
+            <div id="file-selected" class="file-selected" hidden>
+              <span class="file-badge" aria-hidden="true">DOC</span>
+              <span class="file-details">
+                <span id="file-name" class="file-name"></span>
+                <span id="file-size" class="file-size"></span>
+              </span>
+              <button id="remove-file" class="text-button" type="button" aria-label="Remove chosen resume">Remove</button>
+            </div>
+            <p id="resume-error" class="field-error" role="alert" hidden></p>
+          </article>
+
+          <article class="input-card">
+            <div class="card-heading">
+              <span class="step-index" aria-hidden="true">02</span>
+              <div>
+                <h3><label for="jd-input">Job description</label></h3>
+                <p class="card-subtitle">Paste the role requirements</p>
+              </div>
+              <span class="format-tag">Required vs preferred</span>
+            </div>
+
+            <div class="textarea-shell">
+              <textarea id="jd-input" name="jd" rows="9" placeholder="Paste the job description here…&#10;&#10;Headings such as “Required skills” and “Preferred skills” help label each skill. Inline wording like “Python is required” works too." aria-describedby="jd-help jd-counter jd-error" spellcheck="false" autocomplete="off"></textarea>
+              <div class="textarea-meta">
+                <span id="jd-help">Unlabelled skills are treated as Required unless a Preferred label exists.</span>
+                <span id="jd-counter" class="char-counter" aria-live="polite">0 / 20,000</span>
+              </div>
+            </div>
+            <p id="jd-error" class="field-error" role="alert" hidden></p>
+          </article>
+        </div>
+
+        <div id="form-alert" class="form-alert" role="alert" tabindex="-1" hidden></div>
+
+        <div class="form-actions">
+          <div class="action-buttons">
+            <button id="analyze-btn" class="primary-button" type="submit">
+              <span id="analyze-label">Analyse fit</span>
+              <span id="analyze-arrow" class="button-arrow" aria-hidden="true">→</span>
+            </button>
+            <button id="clear-form" class="ghost-button" type="button">Clear</button>
+          </div>
+          <p class="privacy-note">
+            <svg viewBox="0 0 20 20" width="17" height="17" aria-hidden="true"><rect x="4.5" y="9" width="11" height="8" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M7 9V6.8a3 3 0 0 1 6 0V9" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            No persistent storage. Processing happens per request on this server — nothing is sent to a third party.
+          </p>
+        </div>
+      </form>
+    </section>
+
+    <section id="output-region" class="output-region" aria-label="Analysis results">
+      <div id="empty-state" class="empty-state">
+        <div class="empty-intro">
+          <p class="eyebrow">What you will get</p>
+          <h2>From a raw resume to a sharper conversation.</h2>
+        </div>
+        <div class="promise-grid">
+          <article class="promise-card">
+            <span class="promise-number">01</span>
+            <h3>A score you can defend</h3>
+            <p>Weighted evidence from the JD's own skills — with the arithmetic shown, not hidden.</p>
+          </article>
+          <article class="promise-card">
+            <span class="promise-number">02</span>
+            <h3>Matched vs. missing, exactly</h3>
+            <p>Every matched skill carries the resume line behind it. Gaps are named, not softened into prose.</p>
+          </article>
+          <article class="promise-card">
+            <span class="promise-number">03</span>
+            <h3>Questions worth asking</h3>
+            <p>Three specific prompts grounded in this candidate's gaps or project claims, plus a five-line export.</p>
+          </article>
+        </div>
+      </div>
+
+      <div id="loading-state" class="loading-state" role="status" aria-live="polite" hidden>
+        <span class="spinner" aria-hidden="true"></span>
+        <div>
+          <p class="loading-title">Reading the evidence…</p>
+          <p class="loading-copy">Extracting the resume, labelling JD skills and checking each claim against the text.</p>
+        </div>
+      </div>
+
+      <div id="results" class="results" tabindex="-1" aria-live="polite" hidden></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <p class="footer-brand">Shortlist Lens</p>
+      <p>An evidence aid, not a hiring decision. Deterministic lexical matching — no LLM, no training on your data.</p>
+    </div>
+    <p class="footer-note">Scores reflect what is written on the resume. Always verify claims and gaps with the candidate.</p>
+  </footer>
+
+  <noscript>
+    <div class="noscript-note">Shortlist Lens needs JavaScript enabled to run the local match review.</div>
+  </noscript>
+</body>
+</html>

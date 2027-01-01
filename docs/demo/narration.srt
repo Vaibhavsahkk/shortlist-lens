@@ -1,0 +1,35 @@
+1
+00:00:00,000 --> 00:00:09,818
+Hi, this is Shortlist Lens: an evidence-first resume matcher that runs locally, with no API key. Watch a normal run, then a messy PDF edge case and recovery.
+
+2
+00:00:10,138 --> 00:00:20,925
+First, I upload Aisha's synthetic resume as plain text and paste the fictional AI Solutions Engineer job description. The counter confirms what the server will receive. Now I'll analyse the fit.
+
+3
+00:00:21,245 --> 00:00:34,512
+There's the runtime score: ninety-three point eight out of one hundred, a strong fit. Nine job-description skills are evidenced, with one gap. The formula on screen shows the exact weighted arithmetic behind that number, not a hardcoded result.
+
+4
+00:00:34,832 --> 00:00:49,939
+Opening the scoring ledger shows why: required skills weigh one point, preferred half a point, and Aisha earns seven point five out of eight available. Below, every matched skill carries the resume line behind it, labelled experience-backed or mention-only. Docker is explicitly missing.
+
+5
+00:00:50,259 --> 00:01:04,041
+Next, exactly three screening questions. One targets the Docker gap. The other two quote Aisha's own claims about a practical AI workflow and evaluation checklists. Each card shows its target and rationale, so nothing is generic filler.
+
+6
+00:01:04,361 --> 00:01:17,818
+For the recruiter hand-off, the summary is exactly five lines. Copy puts it on the clipboard, and download saves the same text as a file. It's concise enough for email or a screening note, with matched skills, gaps and screening focus up top.
+
+7
+00:01:18,138 --> 00:01:33,235
+Now the edge case. I upload an image-only scanned PDF with no text layer, and re-run. Shortlist Lens refuses to guess. A plain message explains there is little or no extractable text, OCR is unavailable, and the old dashboard and exports disappear.
+
+8
+00:01:33,555 --> 00:01:45,442
+The app stays usable. I choose a genuine two-page text-layer PDF instead and analyse again. This candidate scores seventy-five, with seven skills matched and three gaps. Recovery works in the same session.
+
+9
+00:01:45,762 --> 00:01:59,235
+Shortlist Lens is transparent, deterministic and needs no key or external service. It is an evidence aid, not a hiring decision. The README covers the scoring, tests, synthetic data and what I'd build next. Thanks for watching.
